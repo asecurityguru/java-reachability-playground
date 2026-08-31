@@ -13,7 +13,7 @@ jobs:
         java-version: '21'
         distribution: 'zulu'
         cache: maven
-    - name: Build with Maven cloud
+    - name: Build with Maven and Sonarcloud
       run:  mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=testoneado -Dsonar.organization=testoneado -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=$SONAR_TOKEN
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
