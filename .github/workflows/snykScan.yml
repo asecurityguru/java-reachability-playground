@@ -1,4 +1,4 @@
-name: Example workflow with Maven using Snyk
+name: Example workflow with Maven and Snyk
 on: push
 jobs:
   security:
